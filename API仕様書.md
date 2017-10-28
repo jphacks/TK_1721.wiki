@@ -13,9 +13,13 @@ POST `/api/upload`
 ```
 #### response
 200
-```{}```
+```
+{}
+```
 500
-```{}```
+```
+{}
+```
 
 ## Search
 #### route
@@ -40,7 +44,9 @@ POST `/api/login`
 200
 ```{uid: string}```,
 404 // 失敗した場合
-```{}```
+```
+{}
+```
 
 ## Register
 #### route
@@ -51,6 +57,10 @@ POST `/api/register`
 ```
 #### response
 200
-```{uid: string}```,
+```
+{uid: string}
+```,
 409 // すでにメールアドレスが存在する場合
-```{}```
+```
+{}
+```
