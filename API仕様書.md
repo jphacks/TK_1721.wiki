@@ -42,7 +42,9 @@ POST `/api/login`
 ```
 #### response
 200
-```{uid: string}```,
+```
+{uid: string}
+```,
 404 // 失敗した場合
 ```
 {}
